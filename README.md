@@ -2,7 +2,7 @@
 
 A local-first password manager for Windows, written in Python. Your vault is a single encrypted file that never leaves your device — no server, no account, no sync.
 
-> Diploma project — University Singidunum, Niš (2026).
+> Final exam project — University Singidunum, Niš (2026).
 
 ## Features
 
